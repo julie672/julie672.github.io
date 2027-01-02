@@ -22,8 +22,8 @@ importers:
         specifier: 0.5.0
         version: 0.5.0(astro@7.5.3(@types/node@26.6.12)(yaml@2.9.1))
       '@nohead/sdk':
-        specifier: 0.30.0
-        version: 0.30.0
+        specifier: 0.31.0
+        version: 0.31.0
       astro:
         specifier: ^7.5.3
         version: 7.5.3(@types/node@26.6.12)(yaml@2.9.1)
@@ -580,8 +580,8 @@ packages:
     resolution: {integrity: sha512-hQjtHOuSTxls2HPMi64UJDvC+EyBbOpC1iweXLvHWyN7gFPprl3pcd3suDVOfCNvv+V4Dk/lm2PxPAn0O+d82w==}
     engines: {node: '>=22'}
 
-  '@nohead/sdk@0.30.0':
-    resolution: {integrity: sha512-zF6YmeUxAi7gnx0WPkyefk1oyQUaEoD5kp3Ij7hyevVMJSOIXO6YQIiZAheYzFgy8UCqT0lYGhXf3XKiwK0TfA==}
+  '@nohead/sdk@0.31.0':
+    resolution: {integrity: sha512-VFfKVCZjR/zY9j1IH8mF01IkfT3S3TRTFN1gtA0iFv6Nj6v0TkuAHbpnIwnIpvjKGWjuQgOYzjOq8z+XnJCzdg==}
     engines: {node: '>=22'}
 
   '@oslojs/encoding@1.1.0':
@@ -2308,7 +2308,7 @@ snapshots:
 
   '@nohead/astro@0.5.0(astro@7.5.3(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
-      '@nohead/sdk': 0.30.0
+      '@nohead/sdk': 0.31.0
       astro: 7.5.3(@types/node@26.6.12)(yaml@2.9.1)
       yaml: 2.9.1
 
@@ -2321,7 +2321,7 @@ snapshots:
 
   '@nohead/sdk@0.29.0': {}
 
-  '@nohead/sdk@0.30.0': {}
+  '@nohead/sdk@0.31.0': {}
 
   '@oslojs/encoding@1.1.0': {}
 
